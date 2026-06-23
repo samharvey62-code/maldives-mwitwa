@@ -230,6 +230,7 @@
     <a href="#act2" class="navlink">Act II · Into the Blue</a>
     <a href="#act3" class="navlink">Act III · Thrills &amp; Farewell</a>
     <a href="#book" class="navlink">Book Ahead</a>
+    <a href="#budget" class="navlink">Budget</a>
     <a href="#tips" class="navlink">Solo Survival Kit</a>
   </div>
 </nav>
@@ -276,6 +277,23 @@
 </section>
 
 <!-- ===== SURVIVAL KIT ===== -->
+<section id="budget">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kick">The money bit</div>
+      <h2>Roughly what it costs</h2>
+      <p>A ballpark for one person, 6 nights, mid-range, travelling from the UK in late June 2026 — to compare, not a quote. The big swings are your flights and how fancy your stay is.</p>
+    </div>
+    <div class="note"><b>~£1,500–£2,000 all-in</b> including return flights from the UK. Day-to-day spend (food &amp; getting around): roughly <b>£30–40/day</b>.</div>
+    <div class="tipgrid">
+      <div class="tcard"><div class="ic">✈️</div><h4>Flights · ~£600–750</h4><p>UK → Malé (MLE) return, usually via a Gulf hub or Istanbul.</p></div>
+      <div class="tcard"><div class="ic">🏝️</div><h4>6 nights · ~£300–450</h4><p>A Maafushi guesthouse — a fraction of a resort — including speedboat transfers.</p></div>
+      <div class="tcard"><div class="ic">🤿</div><h4>Activities · ~£450–600</h4><p>Whale-shark trip, scuba try-dive, snorkel safari, watersports, cooking class, resort day-pass.</p></div>
+      <div class="tcard"><div class="ic">🍽️</div><h4>Food &amp; local · ~£30–40/day</h4><p>Local-island cafés are cheap, and it's a dry island so there's no bar tab.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="tips">
   <div class="container">
     <div class="sec-head">
@@ -516,7 +534,7 @@ renderChecks();
 
 /* ---------------- nav scroll-spy ---------------- */
 const links = [...document.querySelectorAll(".navlink")];
-const ids = ["act1","act2","act3","book","tips"];
+const ids = ["act1","act2","act3","book","budget","tips"];
 const io = new IntersectionObserver(entries=>{
   entries.forEach(en=>{
     if(en.isIntersecting){
