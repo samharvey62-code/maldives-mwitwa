@@ -24,10 +24,12 @@
   .container{max-width:1080px;margin:0 auto;padding:0 22px}
 
   /* ---------------- HERO ---------------- */
-  .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#0a3a66 0%,#0e6e8a 42%,#16b6c9 100%);color:#fff}
+  .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#0a3a66 0%,#0e6e8a 44%,#149fb4 100%);color:#fff}
+  .hero::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+    background:linear-gradient(180deg,rgba(8,40,62,0) 38%,rgba(6,34,52,.5) 74%,rgba(4,26,42,.72) 100%)}
   .hero svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-  .sun{position:absolute;top:12%;left:50%;transform:translateX(-50%);width:150px;height:150px;border-radius:50%;
-    background:radial-gradient(circle,#fff2cf,#ffc24d 58%,#ff9a3c);box-shadow:0 0 90px 34px rgba(255,180,70,.45);z-index:0}
+  .sun{position:absolute;top:5%;left:50%;transform:translateX(-50%);width:128px;height:128px;border-radius:50%;
+    background:radial-gradient(circle,#fff2cf,#ffc24d 58%,#ff9a3c);box-shadow:0 0 84px 30px rgba(255,180,70,.42);z-index:0}
   .hero-inner{position:relative;z-index:3;padding:64px 22px 118px;text-align:center}
   .eyebrow{font-weight:700;letter-spacing:.32em;text-transform:uppercase;font-size:12px;color:var(--sky);margin-bottom:16px}
   .hero h1{font-size:clamp(42px,9vw,102px);font-weight:800;text-shadow:0 4px 30px rgba(0,0,0,.28)}
