@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mwitwa in the Maldives — Jun 26 → Jul 2 '26</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#06283d; --ink-2:#2c596b; --sand:#fbf6ea; --sand-2:#f0e6d2;
+    --lagoon:#16b6c9; --aqua:#46d2da; --deep:#0e6e8a; --reef:#12869b;
+    --coral:#ff6f5e; --sun:#ffb22e; --pink:#ff5d8f; --palm:#1d7a5f; --sky:#bff0f1;
+    --line:rgba(6,40,61,.12); --shadow:0 18px 40px rgba(6,40,61,.13);
+    --tag-snorkel:#12a3b8; --tag-wildlife:#2f6fd0; --tag-adrenaline:#ff5a5f;
+    --tag-culture:#e9963a; --tag-chill:#2fb58f; --tag-travel:#7c8aa5;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.55;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.disp{font-family:"Bricolage Grotesque",sans-serif;letter-spacing:-.02em;line-height:1.0}
+  a{color:inherit}
+  .container{max-width:1080px;margin:0 auto;padding:0 22px}
+
+  /* ---------------- HERO ---------------- */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#0a3a66 0%,#0e6e8a 42%,#16b6c9 100%);color:#fff}
+  .hero svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+  .sun{position:absolute;top:12%;left:50%;transform:translateX(-50%);width:150px;height:150px;border-radius:50%;
+    background:radial-gradient(circle,#fff2cf,#ffc24d 58%,#ff9a3c);box-shadow:0 0 90px 34px rgba(255,180,70,.45);z-index:0}
+  .hero-inner{position:relative;z-index:3;padding:64px 22px 118px;text-align:center}
+  .eyebrow{font-weight:700;letter-spacing:.32em;text-transform:uppercase;font-size:12px;color:var(--sky);margin-bottom:16px}
+  .hero h1{font-size:clamp(42px,9vw,102px);font-weight:800;text-shadow:0 4px 30px rgba(0,0,0,.28)}
+  .hero h1 .o{color:#ffd36b}
+  .hero .dates{margin-top:18px;font-size:clamp(16px,2.4vw,22px);font-weight:600;color:#eaffff}
+  .hero .sub{margin:14px auto 0;max-width:50ch;color:#dafafa;font-size:16px}
+  .crewtag{display:inline-flex;gap:9px;align-items:center;margin-top:24px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);
+    padding:9px 18px;border-radius:40px;font-weight:600;font-size:14px;backdrop-filter:blur(6px)}
+  .hero-stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+  .hstat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px 20px;min-width:118px}
+  .hstat b{display:block;font-family:"Bricolage Grotesque";font-size:30px;font-weight:800;color:#ffd36b}
+  .hstat span{font-size:12.5px;letter-spacing:.05em;color:#dafafa}
+
+  /* ---------------- ROUTE STRIP ---------------- */
+  .route{background:#08344f;color:#fff;padding:22px 0}
+  .route-scroll{display:flex;align-items:center;gap:8px;overflow-x:auto;padding-bottom:6px}
+  .route-scroll::-webkit-scrollbar{height:6px}
+  .route-scroll::-webkit-scrollbar-thumb{background:rgba(255,255,255,.25);border-radius:4px}
+  .stop{flex:0 0 auto;text-align:center}
+  .stop .dot{font-size:22px}
+  .stop .nm{font-family:"Bricolage Grotesque";font-weight:700;font-size:16px;margin-top:2px}
+  .stop .nights{font-size:12px;color:var(--sky)}
+  .leg{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;color:#ffd36b;font-size:12px;font-weight:600;padding:0 4px;min-width:62px}
+  .leg .ln{width:100%;height:2px;background:repeating-linear-gradient(90deg,#ffd36b 0 6px,transparent 6px 11px);margin-bottom:4px}
+
+  /* ---------------- NAV ---------------- */
+  nav{position:sticky;top:0;z-index:40;background:rgba(251,246,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;gap:6px;align-items:center;padding:10px 22px;max-width:1080px;margin:0 auto;overflow-x:auto}
+  .nav-inner .brand{font-family:"Bricolage Grotesque";font-weight:800;margin-right:auto;font-size:16px;white-space:nowrap}
+  .nav-inner a{text-decoration:none;font-weight:600;font-size:14px;color:var(--ink-2);padding:8px 14px;border-radius:9px;white-space:nowrap;transition:.15s}
+  .nav-inner a:hover{background:var(--sand-2)}
+  .nav-inner a.on{background:var(--deep);color:#fff}
+
+  section{padding:62px 0}
+  .sec-head{margin-bottom:30px}
+  .sec-head .kick{font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:12.5px;color:var(--coral)}
+  .sec-head h2{font-size:clamp(30px,5vw,46px);font-weight:800;margin-top:8px}
+  .sec-head p{margin-top:10px;color:var(--ink-2);max-width:64ch;font-size:16.5px}
+
+  /* ---------------- NOTE BANNER ---------------- */
+  .note{background:linear-gradient(120deg,#fff5e6,#ffeede);border:1px solid #f3d6b0;border-left:6px solid var(--sun);
+    border-radius:14px;padding:18px 20px;margin-bottom:30px;font-size:15px;color:#5a4326}
+  .note b{color:#8a5a13}
+
+  /* ---------------- FILTER CHIPS ---------------- */
+  .filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:30px;position:sticky;top:54px;z-index:20;padding:6px 0}
+  .chip{cursor:pointer;border:1.5px solid var(--line);background:#fff;border-radius:30px;padding:8px 16px;font-weight:600;font-size:13.5px;
+    display:flex;align-items:center;gap:7px;transition:.15s;color:var(--ink-2)}
+  .chip .sw{width:11px;height:11px;border-radius:50%}
+  .chip:hover{border-color:var(--ink-2)}
+  .chip.off{opacity:.4}
+  .chip.allchip{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .chip.allchip.off{opacity:.4}
+
+  /* ---------------- ACT + DAY CARDS ---------------- */
+  .act-banner{display:flex;align-items:baseline;gap:14px;margin:8px 0 26px;padding-bottom:14px;border-bottom:3px solid var(--ink)}
+  .act-banner .num{font-family:"Bricolage Grotesque";font-weight:800;font-size:54px;color:var(--sand-2);-webkit-text-stroke:2px var(--ink);line-height:.8}
+  .act-banner h3{font-size:clamp(22px,4vw,32px);font-weight:800}
+  .act-banner .meta{margin-left:auto;font-weight:600;color:var(--ink-2);font-size:14px;text-align:right;white-space:nowrap}
+
+  .day{background:#fff;border:1px solid var(--line);border-radius:18px;margin-bottom:18px;overflow:hidden;box-shadow:var(--shadow);
+    transition:opacity .25s, transform .25s;border-left:6px solid var(--lagoon)}
+  .day.hide{display:none}
+  .day-top{display:flex;gap:18px;align-items:flex-start;padding:22px 24px;flex-wrap:wrap}
+  .daynum{flex:0 0 auto;text-align:center;background:var(--deep);color:#fff;border-radius:13px;padding:10px 14px;min-width:74px}
+  .daynum .d{font-family:"Bricolage Grotesque";font-weight:800;font-size:24px;line-height:1}
+  .daynum .wd{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--sky);margin-top:3px}
+  .daynum .mo{font-size:12px;color:#dafafa}
+  .day-headtext{flex:1 1 320px;min-width:240px}
+  .day-loc{font-weight:700;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--reef);display:flex;align-items:center;gap:6px}
+  .day-headtext h4{font-family:"Bricolage Grotesque";font-weight:800;font-size:clamp(20px,3vw,27px);margin:5px 0 8px}
+  .day-headtext .blurb{color:var(--ink-2);font-size:15.5px}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+  .tag{font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 10px;border-radius:20px;color:#fff}
+
+  .moves{padding:0 24px 8px 24px}
+  .move{display:flex;gap:13px;padding:13px 0;border-top:1px dashed var(--line)}
+  .move .mi{flex:0 0 auto;font-size:22px;width:30px;text-align:center}
+  .move .mt b{font-weight:700}
+  .move .mt{font-size:15.5px}
+  .move .mt .note-inline{color:var(--ink-2);font-size:14px}
+  .day-foot{display:flex;gap:16px;flex-wrap:wrap;align-items:center;padding:14px 24px 20px;background:var(--sand);border-top:1px solid var(--line)}
+  .tip{flex:1 1 320px;font-size:14px;color:var(--ink-2)}
+  .tip b{color:var(--coral)}
+  .blinks{display:flex;gap:8px;flex-wrap:wrap}
+  .blink{text-decoration:none;font-weight:700;font-size:13px;background:#fff;border:1.5px solid var(--ink);border-radius:9px;padding:7px 13px;transition:.15s}
+  .blink:hover{background:var(--ink);color:#fff}
+  .blink::after{content:" ↗";font-weight:400}
+
+  /* ---------------- BOOK AHEAD ---------------- */
+  .book{background:#08344f;color:#fff}
+  .book .sec-head h2{color:#fff}
+  .book .sec-head .kick{color:#ffd36b}
+  .book .sec-head p{color:#dafafa}
+  .progress-wrap{background:rgba(255,255,255,.12);border-radius:30px;height:16px;overflow:hidden;margin:6px 0 4px;border:1px solid rgba(255,255,255,.2)}
+  .progress-wrap>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--aqua),#ffd36b);transition:width .4s}
+  .progress-label{font-weight:700;font-size:14px;color:#ffd36b;margin-bottom:22px}
+  .checklist{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:720px){.checklist{grid-template-columns:1fr}}
+  .check{display:flex;gap:13px;align-items:flex-start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);
+    border-radius:13px;padding:15px 17px;cursor:pointer;transition:.15s}
+  .check:hover{background:rgba(255,255,255,.12)}
+  .check .box{flex:0 0 auto;width:26px;height:26px;border-radius:7px;border:2px solid var(--aqua);display:flex;align-items:center;justify-content:center;font-weight:800;transition:.15s;color:transparent}
+  .check.done .box{background:var(--aqua);color:#08344f}
+  .check .ct b{display:block;font-family:"Bricolage Grotesque";font-weight:700;font-size:15.5px}
+  .check.done .ct b{text-decoration:line-through;opacity:.7}
+  .check .ct span{font-size:13.5px;color:#dafafa}
+  .urgent{color:#ffd36b;font-weight:700;font-size:12px;letter-spacing:.05em}
+
+  /* ---------------- TIPS ---------------- */
+  .tipgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:820px){.tipgrid{grid-template-columns:1fr}}
+  .tcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow)}
+  .tcard.flag{border-left:6px solid var(--coral)}
+  .tcard .ic{font-size:30px}
+  .tcard h4{font-family:"Bricolage Grotesque";font-weight:800;font-size:18px;margin:10px 0 6px}
+  .tcard p{font-size:14.5px;color:var(--ink-2)}
+  .tcard p b{color:var(--ink)}
+
+  footer{background:var(--ink);color:#bcd2dc;padding:46px 0 60px;font-size:13.5px}
+  footer h4{font-family:"Bricolage Grotesque";color:#fff;font-weight:800;font-size:18px;margin-bottom:10px}
+  footer a{color:var(--sky);text-decoration:none}
+  footer a:hover{text-decoration:underline}
+  .srcs{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:10px}
+  .disclaim{margin-top:26px;color:#7e96a2;font-size:12.5px;max-width:74ch}
+  .sign{margin-top:18px;font-size:14px;color:#dafafa}
+</style>
+</head>
+<body>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <div class="sun"></div>
+  <svg viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#37cdd6"/><stop offset="1" stop-color="#15a9bd"/></linearGradient>
+      <linearGradient id="w2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fb6c9"/><stop offset="1" stop-color="#0e7e96"/></linearGradient>
+      <linearGradient id="w3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e7088"/><stop offset="1" stop-color="#075066"/></linearGradient>
+    </defs>
+    <!-- distant water bands -->
+    <path fill="url(#w3)" d="M0 300 Q300 270 600 300 T1200 300 L1200 420 L0 420 Z" opacity=".9"/>
+    <path fill="url(#w2)" d="M0 340 Q300 312 600 340 T1200 340 L1200 420 L0 420 Z"/>
+    <path fill="url(#w1)" d="M0 378 Q300 354 600 378 T1200 378 L1200 420 L0 420 Z"/>
+    <!-- tiny sandbank -->
+    <ellipse cx="600" cy="312" rx="150" ry="20" fill="#f4ead0"/>
+    <ellipse cx="600" cy="308" rx="120" ry="13" fill="#fbf3e0"/>
+    <!-- palm -->
+    <g transform="translate(600,308)">
+      <path d="M0 0 C-4 -34 -6 -58 -2 -82" stroke="#7a5a32" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <path d="M-2 -82 C-30 -96 -54 -94 -74 -80 C-50 -88 -26 -86 -2 -82 Z" fill="#1d7a5f"/>
+      <path d="M-2 -82 C24 -98 50 -98 72 -82 C48 -90 22 -88 -2 -82 Z" fill="#1f8a6b"/>
+      <path d="M-2 -82 C-18 -108 -16 -130 0 -148 C-6 -126 -4 -104 -2 -82 Z" fill="#239a76"/>
+      <path d="M-2 -82 C16 -106 40 -116 64 -114 C40 -106 18 -98 -2 -82 Z" fill="#1d7a5f"/>
+      <path d="M-2 -82 C-26 -104 -50 -112 -70 -108 C-46 -102 -24 -94 -2 -82 Z" fill="#1f8a6b"/>
+    </g>
+    <!-- little fish/birds -->
+    <path d="M120 150 q10 -8 20 0 q-10 4 -20 0Z" fill="#cdeff2" opacity=".7"/>
+    <path d="M1050 120 q10 -8 20 0 q-10 4 -20 0Z" fill="#cdeff2" opacity=".7"/>
+  </svg>
+  <div class="hero-inner">
+    <div class="eyebrow">A little something I planned for you 💙</div>
+    <h1>Mwitwa in the<br><span class="o">Maldives</span></h1>
+    <div class="dates">26 June → 2 July 2026 · 6 nights · based on Maafushi 🇲🇻</div>
+    <p class="sub">Snorkel with whale sharks, cook a real island curry, fly a parasail over a turquoise lagoon, and end each day with a sunset that doesn't look real. Your trip, your pace.</p>
+    <div class="crewtag">👩‍⚕️ Solo, fearless &amp; very well-earned — Dr Mwitwa Kafula</div>
+    <div class="hero-stats">
+      <div class="hstat"><b>6</b><span>nights on the water</span></div>
+      <div class="hstat"><b>🦈</b><span>whale sharks</span></div>
+      <div class="hstat"><b>28°C</b><span>warm sea</span></div>
+      <div class="hstat"><b>1</b><span>island, all yours</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== ROUTE STRIP ===== -->
+<div class="route">
+  <div class="container">
+    <div class="route-scroll">
+      <div class="stop"><div class="dot">✈️</div><div class="nm">Malé (MLE)</div><div class="nights">land &amp; explore</div></div>
+      <div class="leg"><div class="ln"></div>speedboat</div>
+      <div class="stop"><div class="dot">🏝️</div><div class="nm">Maafushi</div><div class="nights">6 nights · base</div></div>
+      <div class="leg"><div class="ln"></div>boat trip</div>
+      <div class="stop"><div class="dot">🦈</div><div class="nm">South Ari</div><div class="nights">whale sharks</div></div>
+      <div class="leg"><div class="ln"></div>boat trip</div>
+      <div class="stop"><div class="dot">🏖️</div><div class="nm">Sandbank</div><div class="nights">day trips</div></div>
+      <div class="leg"><div class="ln"></div>boat trip</div>
+      <div class="stop"><div class="dot">🛥️</div><div class="nm">Resort day</div><div class="nights">luxe finale</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== NAV ===== -->
+<nav>
+  <div class="nav-inner">
+    <span class="brand">🌴 Maldives '26</span>
+    <a href="#act1" class="navlink">Act I · Arrival</a>
+    <a href="#act2" class="navlink">Act II · Into the Blue</a>
+    <a href="#act3" class="navlink">Act III · Thrills &amp; Farewell</a>
+    <a href="#book" class="navlink">Book Ahead</a>
+    <a href="#tips" class="navlink">Solo Survival Kit</a>
+  </div>
+</nav>
+
+<!-- ===== ITINERARY ===== -->
+<section id="itinerary">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kick">The Plan</div>
+      <h2>Day by day</h2>
+      <p>Three acts: arrive and settle into island life, spend the middle days under the water with the big stuff, then chase the thrills, the food and the culture before a luxe send-off. Filter by what you fancy — tap a chip to dim the rest.</p>
+    </div>
+
+    <div class="note">
+      <b>Honesty first, because you asked for it:</b> a couple of things on your wishlist just don't exist in the Maldives — there's <b>no commercial skydiving, quad-biking or zip-lining</b> here (the islands are tiny, flat and sandy). I've swapped in the real adrenaline the Maldives <i>does</i> do brilliantly — parasailing, jet-ski, flyboard, scuba and whale-shark swims — and parked the skydiving idea in the <a href="#tips" style="color:#8a5a13;font-weight:700">Solo Survival Kit</a> as a Dubai-stopover option. And late June is "green season": mostly sunny, but the odd shower is possible — no one can promise zero rain.
+    </div>
+
+    <div class="filters" id="filters">
+      <div class="chip allchip" data-tag="all">All days</div>
+      <div class="chip" data-tag="snorkel"><span class="sw" style="background:var(--tag-snorkel)"></span>Snorkel &amp; reef</div>
+      <div class="chip" data-tag="wildlife"><span class="sw" style="background:var(--tag-wildlife)"></span>Wildlife</div>
+      <div class="chip" data-tag="adrenaline"><span class="sw" style="background:var(--tag-adrenaline)"></span>Adrenaline</div>
+      <div class="chip" data-tag="culture"><span class="sw" style="background:var(--tag-culture)"></span>Culture &amp; cooking</div>
+      <div class="chip" data-tag="chill"><span class="sw" style="background:var(--tag-chill)"></span>Chill</div>
+      <div class="chip" data-tag="travel"><span class="sw" style="background:var(--tag-travel)"></span>Travel</div>
+    </div>
+
+    <div id="acts"></div>
+  </div>
+</section>
+
+<!-- ===== BOOK AHEAD ===== -->
+<section id="book" class="book">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kick">Don't get caught out</div>
+      <h2>Sort before you fly</h2>
+      <p>Green season is quieter, but the best boats (whale sharks especially) and the Friday speedboat still sell out. Lock these in — tap to tick them off (saved on this device).</p>
+    </div>
+    <div class="progress-wrap"><i id="progBar"></i></div>
+    <div class="progress-label" id="progLabel">0 of 0 sorted</div>
+    <div class="checklist" id="checklist"></div>
+  </div>
+</section>
+
+<!-- ===== SURVIVAL KIT ===== -->
+<section id="tips">
+  <div class="container">
+    <div class="sec-head">
+      <div class="kick">Local knowledge, just for you</div>
+      <h2>The solo survival kit</h2>
+      <p>The bits the brochures skip — so you arrive knowing how the place actually works, and travel smart and safe.</p>
+    </div>
+    <div class="tipgrid">
+      <div class="tcard flag"><div class="ic">🪂</div><h4>The skydiving truth</h4><p>Straight up: <b>there's no skydiving, quad-biking or zip-lining in the Maldives</b> — too small and flat. The thrills here are all on and under the water. If you really want the jump, the cleanest option is a <b>tandem skydive in Dubai</b> on a layover (Emirates routes through there) — booked separately. Your in-Maldives adrenaline is parasailing, jet-ski, flyboard and a try-dive.</p></div>
+      <div class="tcard flag"><div class="ic">🌦️</div><h4>Green-season weather</h4><p>Late June is the start of the <b>southwest monsoon ("green season")</b> — expect <b>mostly sun with the odd short, warm downpour</b>, the occasional breezy day, and lower prices &amp; fewer people. Bonus: it's <b>prime whale-shark, manta and surf season.</b> Keep plans flexible and you'll barely notice a shower. No one can honestly promise zero rain.</p></div>
+      <div class="tcard"><div class="ic">🧕</div><h4>Local-island etiquette</h4><p>Maafushi is a <b>local Muslim island</b>, not a resort — so <b>dress modestly in the village</b> (shoulders &amp; knees covered), and save swimwear for the signposted <b>"Bikini Beach."</b> Local islands are <b>dry (no alcohol)</b> — drink on a resort day-trip or a "floating bar." It's all very relaxed once you know the rule.</p></div>
+      <div class="tcard"><div class="ic">👩‍🦱</div><h4>Solo &amp; female — you're good</h4><p>The Maldives is one of the <b>safest places to travel solo</b>, and Maafushi is used to independent women travellers. Smart habits: book <b>licensed operators</b>, share your day plan with your guesthouse, keep modest cover in the village, and you'll be looked after. Female crew &amp; guides are common on the snorkel boats.</p></div>
+      <div class="tcard"><div class="ic">⛴️</div><h4>The Friday ferry trap</h4><p>You land on a <b>Friday</b> — and the cheap <b>public ferry to Maafushi doesn't run on Fridays</b> (it's the holy day). So pre-book a <b>speedboat transfer</b> instead (~30 mins vs ~1.5 hrs anyway). Tell them your flight number so they wait if you're late.</p></div>
+      <div class="tcard"><div class="ic">🛂</div><h4>Money &amp; admin</h4><p><b>Free visa on arrival</b> (30 days) — just make sure your passport's valid. Complete the free <b>IMUGA "Traveller Declaration" online within 96 hrs before</b> arrival <i>and</i> departure. <b>USD &amp; cards work everywhere</b>; carry some small cash for the village. Grab a <b>tourist eSIM</b> (Dhiraagu/Ooredoo) at the airport.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <h4>The intel behind the plan</h4>
+    <p>Operators, transfers and entry rules pulled from these sources — book direct via the links on each day.</p>
+    <div class="srcs">
+      <a href="https://www.macl.aero/" target="_blank" rel="noopener">Velana Intl Airport (MLE)</a>
+      <a href="https://mtcc.mv/schedules-2/" target="_blank" rel="noopener">MTCC ferry schedules</a>
+      <a href="https://www.getyourguide.com/maafushi-l159192/snorkeling-tc57/" target="_blank" rel="noopener">Whale shark &amp; manta snorkel</a>
+      <a href="https://www.getyourguide.com/maafushi-l159192/maafushi-boat-tour-with-coral-garden-snorkeling-and-lunch-t728674/" target="_blank" rel="noopener">Coral &amp; turtle snorkel + lunch</a>
+      <a href="https://www.maafushidive.com/products/discover-scuba-diving" target="_blank" rel="noopener">Maafushi Dive — try-dive</a>
+      <a href="https://www.maafushidive.com/products/parasailing" target="_blank" rel="noopener">Parasailing</a>
+      <a href="https://www.maafushidive.com/collections/power-sports" target="_blank" rel="noopener">Jet-ski &amp; flyboard</a>
+      <a href="https://www.getyourguide.com/en-gb/maafushi-l159192/maafushi-sri-lankan-rice-and-curry-cooking-class-t940749/" target="_blank" rel="noopener">Cooking class</a>
+      <a href="https://www.getyourguide.com/male-l159176/maldives-sunset-cruise-with-dolphin-watching-t945831/" target="_blank" rel="noopener">Sunset dolphin cruise</a>
+      <a href="https://www.getyourguide.com/maafushi-l159192/day-trips-tc172/" target="_blank" rel="noopener">Resort day-trips</a>
+      <a href="https://www.getyourguide.com/male-l159176/maldives-male-city-private-walking-tour-t833175/" target="_blank" rel="noopener">Malé city walk</a>
+      <a href="https://visitmaldives.com/en/maldives/travel-information" target="_blank" rel="noopener">Visit Maldives — travel info</a>
+      <a href="https://imuga.immigration.gov.mv/" target="_blank" rel="noopener">IMUGA traveller declaration</a>
+      <a href="https://www.skydivedubai.ae/" target="_blank" rel="noopener">Skydive Dubai (layover option)</a>
+    </div>
+    <p class="disclaim">Itinerary built June 2026 as a gift, based on Maafushi. Prices, schedules, boat availability and entry rules change — confirm everything when you book, especially the Friday speedboat transfer, whale-shark trip dates, weather on the day and the IMUGA declaration window. Activities are weather-dependent in green season; keep a flexible spare day. Travel insurance with water-sports/diving cover is a must.</p>
+    <p class="sign">Have the most incredible time out there. Swim with the big fish, eat everything, say yes to the scary stuff. — with love 💙</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+"use strict";
+const $ = s => document.querySelector(s);
+
+/* ---------------- itinerary data ---------------- */
+const TAGS = {
+  snorkel:{label:"Snorkel",c:"var(--tag-snorkel)"},
+  wildlife:{label:"Wildlife",c:"var(--tag-wildlife)"},
+  adrenaline:{label:"Adrenaline",c:"var(--tag-adrenaline)"},
+  culture:{label:"Culture",c:"var(--tag-culture)"},
+  chill:{label:"Chill",c:"var(--tag-chill)"},
+  travel:{label:"Travel",c:"var(--tag-travel)"},
+};
+
+const ACTS = [
+  { id:"act1", num:"I", title:"Island arrival", meta:"Jun 26–27 · land &amp; settle",
+    days:[
+    { d:26, wd:"Fri", mo:"Jun", loc:"Malé → Maafushi", emoji:"🛬", title:"Land, a taste of Malé, then island-bound",
+      tags:["travel","culture","chill"],
+      blurb:"Touch down at Velana (MLE). If your flight lands with daylight to spare, dip into the little capital before the speedboat whisks you to Maafushi.",
+      moves:[
+        {i:"🕌",t:"Optional first taste: a short <b>Malé old-town wander</b> — the coral-stone <b>Old Friday Mosque (Hukuru Miskiy)</b>, the buzzing <b>fish &amp; produce markets</b> and Sultan Park — on a guided walk so you get the stories, not just the sights."},
+        {i:"⛴️",t:"<b>Speedboat to Maafushi</b> (~30 mins). Heads up — it's a <b>Friday</b>, so the cheap public ferry isn't running; the pre-booked speedboat is the move (give them your flight number)."},
+        {i:"🌅",t:"Drop your bag, breathe, and watch your first <b>sunset from Bikini Beach</b>. Early night — the water's calling tomorrow."},
+      ],
+      tip:"Complete your free <b>IMUGA traveller declaration</b> online before you fly (within 96 hrs of arrival). Grab a tourist eSIM at the airport so you're connected the moment you land.",
+      links:[{t:"Malé city walk",u:"https://www.getyourguide.com/male-l159176/maldives-male-city-private-walking-tour-t833175/"},{t:"Airport (MLE)",u:"https://www.macl.aero/"},{t:"IMUGA declaration",u:"https://imuga.immigration.gov.mv/"}] },
+
+    { d:27, wd:"Sat", mo:"Jun", loc:"Maafushi reefs", emoji:"🐢", title:"First swim: coral garden, turtles & nurse sharks",
+      tags:["snorkel","wildlife","chill"],
+      blurb:"Ease into the blue with the classic Maafushi snorkel safari — three stops, warm water, and almost certainly your first wild turtle.",
+      moves:[
+        {i:"🤿",t:"<b>Coral garden, turtle &amp; nurse-shark snorkel</b> half-day boat trip — drift over technicolour reef, hang with green turtles and harmless nurse sharks, with crew watching over you."},
+        {i:"🏖️",t:"The trip usually pairs with a <b>sandbank stop &amp; lunch</b> — a tiny strip of white sand in the middle of the ocean, just for the boat."},
+        {i:"📸",t:"Back on Maafushi for late-afternoon swims off Bikini Beach and a fresh-fish dinner at the guesthouse."},
+      ],
+      tip:"Reef-safe sunscreen only, and a rash vest saves your back from the equator sun. Don't touch the coral or chase the turtles — float still and they'll come to you.",
+      links:[{t:"Coral & turtle snorkel + lunch",u:"https://www.getyourguide.com/maafushi-l159192/maafushi-boat-tour-with-coral-garden-snorkeling-and-lunch-t728674/"}] },
+  ]},
+
+  { id:"act2", num:"II", title:"Into the blue", meta:"Jun 28–29 · the big stuff",
+    days:[
+    { d:28, wd:"Sun", mo:"Jun", loc:"South Ari Atoll", emoji:"🦈", title:"Swim with whale sharks & manta rays",
+      tags:["wildlife","snorkel"],
+      blurb:"The bucket-list day. A full-day boat south to South Ari Atoll, where the world's biggest fish cruises year-round — and green season is one of the best times to find them.",
+      moves:[
+        {i:"🦈",t:"<b>Whale shark snorkel safari</b> — slip into open water beside a gentle giant up to 10m long. Totally harmless, utterly unforgettable. Guides spot them from the boat and position you to swim alongside."},
+        {i:"🌊",t:"Same trip often includes a <b>manta ray cleaning station</b> — these 3m-wide rays glide right under you — plus another reef stop and lunch aboard."},
+        {i:"💆",t:"Back on Maafushi by late afternoon, knackered and grinning. A quiet dinner and an early one — you've earned it."},
+      ],
+      tip:"This is the trip that sells out first — book it for early in your stay so you've got a <b>spare day to re-roll if the weather turns.</b> No flippers-flapping near the animals; the guides will brief you.",
+      links:[{t:"Whale shark & manta safari",u:"https://www.getyourguide.com/maafushi-l159192/snorkeling-tc57/"}] },
+
+    { d:29, wd:"Mon", mo:"Jun", loc:"Maafushi house reef", emoji:"🤿", title:"Go under: Discover Scuba try-dive",
+      tags:["adrenaline","wildlife"],
+      blurb:"You've snorkelled the surface — now actually breathe underwater. No licence, no experience needed: a PADI instructor takes you down one-on-one.",
+      moves:[
+        {i:"🐠",t:"<b>Discover Scuba Diving</b> at Maafushi's PADI 5-star centre — pool/shallow briefing, then a guided shallow dive on the reef. The first breath underwater is a proper rush."},
+        {i:"🪸",t:"Hover eye-to-eye with reef fish, rays and maybe a turtle in a world that's silent and weightless. A doctor's brain will love how it actually works."},
+        {i:"☕",t:"Afternoon off: hammock, book, Bikini Beach, and the little café strip. Build in nothing — this is your recovery day."},
+      ],
+      tip:"If you love it, the same centre runs a multi-day <b>PADI Open Water course</b> — but don't dive within ~24 hrs of a flight, so keep diving to the early part of the trip.",
+      links:[{t:"Discover Scuba — Maafushi Dive",u:"https://www.maafushidive.com/products/discover-scuba-diving"}] },
+  ]},
+
+  { id:"act3", num:"III", title:"Thrills, flavour & farewell", meta:"Jun 30 – Jul 2 · send-off",
+    days:[
+    { d:30, wd:"Tue", mo:"Jun", loc:"Maafushi lagoon", emoji:"🪂", title:"Adrenaline day: parasail, jet-ski & flyboard",
+      tags:["adrenaline"],
+      blurb:"The real-Maldives thrill day. Everything that flies, skims or launches you off the water — all from Maafushi's lagoon.",
+      moves:[
+        {i:"🪂",t:"<b>Parasailing</b> — strapped under a chute and lifted high above the lagoon for the kind of view that usually needs a plane. Calm, soaring, ridiculous in the best way."},
+        {i:"🌊",t:"<b>Jet-ski safari</b> across the flats and a go on the <b>flyboard</b> (water-jet boots that hover you above the surface) for anyone chasing the proper rush."},
+        {i:"🏄",t:"Optional: June is good <b>surf season</b> in the Maldives — Maafushi Dive can sort a beginner-friendly wave session if you fancy adding one."},
+      ],
+      tip:"Do the high-energy stuff in the <b>morning</b> when the lagoon's glassiest. Wear that rash vest and double up on reef-safe SPF — you're exposed out there for hours.",
+      links:[{t:"Parasailing",u:"https://www.maafushidive.com/products/parasailing"},{t:"Jet-ski & flyboard",u:"https://www.maafushidive.com/collections/power-sports"},{t:"Maafushi Dive (surf)",u:"https://www.maafushidive.com/"}] },
+
+    { d:1, wd:"Wed", mo:"Jul", loc:"Maafushi village", emoji:"🍛", title:"Cook like a local & soak up the culture",
+      tags:["culture"],
+      blurb:"Your 'immerse in local culture' day — hands in the spice, feet in the village, the most personal day of the trip.",
+      moves:[
+        {i:"🍛",t:"<b>Maldivian-style cooking class</b> — learn to build a proper island rice-and-curry from scratch (coconut, fresh-caught fish, the local spice mix), then sit down and eat what you made."},
+        {i:"🚶‍♀️",t:"Wander the <b>village</b> in the cooler late afternoon — the harbour, the little shops, the everyday Maldives that resorts never show you. Modest cover here, then back to Bikini Beach for a dip."},
+        {i:"🌅",t:"Pick up a souvenir or two and grab a sundowner mocktail (local islands are dry) as the call to prayer drifts over the rooftops."},
+      ],
+      tip:"Ask your host about a <b>home-style dinner</b> or any village events on — the warmest bits of these days are the unplanned chats. A few words of Dhivehi (“shukuriyya” = thank you) go a long way.",
+      links:[{t:"Cooking class",u:"https://www.getyourguide.com/en-gb/maafushi-l159192/maafushi-sri-lankan-rice-and-curry-cooking-class-t940749/"},{t:"Local etiquette guide",u:"https://visitmaldives.com/en/maldives/travel-information"}] },
+
+    { d:2, wd:"Thu", mo:"Jul", loc:"Resort day → Malé", emoji:"🛥️", title:"Luxe send-off, sunset dolphins & home",
+      tags:["chill","wildlife","travel"],
+      blurb:"Finish on a high. A taste of the postcard Maldives, a final sunset with dolphins, then wheels up — depending on your flight time, do as much of this as the day allows.",
+      moves:[
+        {i:"🛥️",t:"<b>Resort day-pass</b> from Maafushi — overwater villas, an infinity pool and a proper cocktail on a private island. The luxury Maldives, just for an afternoon."},
+        {i:"🐬",t:"<b>Sunset dolphin cruise</b> — pods of spinner dolphins riding the bow as the sky goes pink. The perfect last image of the trip."},
+        {i:"✈️",t:"<b>Speedboat back to MLE</b> in good time for your flight. Remember: complete the <b>IMUGA departure declaration</b>, and no diving in the 24 hrs before you fly."},
+      ],
+      tip:"If your flight's late evening you can fit both the resort day <i>and</i> the cruise; if it's earlier, pick one and go straight to the airport. Leave a generous buffer for the boat transfer.",
+      links:[{t:"Resort day-trips",u:"https://www.getyourguide.com/maafushi-l159192/day-trips-tc172/"},{t:"Sunset dolphin cruise",u:"https://www.getyourguide.com/male-l159176/maldives-sunset-cruise-with-dolphin-watching-t945831/"},{t:"IMUGA declaration",u:"https://imuga.immigration.gov.mv/"}] },
+  ]},
+];
+
+/* ---------------- render ---------------- */
+function dayHTML(day){
+  const tags = day.tags.map(t=>`<span class="tag" style="background:${TAGS[t].c}">${TAGS[t].label}</span>`).join("");
+  const moves = day.moves.map(m=>`<div class="move"><div class="mi">${m.i}</div><div class="mt">${m.t}</div></div>`).join("");
+  const links = (day.links||[]).map(l=>`<a class="blink" href="${l.u}" target="_blank" rel="noopener">${l.t}</a>`).join("");
+  return `<article class="day" data-tags="${day.tags.join(' ')}">
+    <div class="day-top">
+      <div class="daynum"><div class="d">${day.d}</div><div class="wd">${day.wd}</div><div class="mo">${day.mo}</div></div>
+      <div class="day-headtext">
+        <div class="day-loc">📍 ${day.loc}</div>
+        <h4>${day.emoji} ${day.title}</h4>
+        <div class="blurb">${day.blurb}</div>
+        <div class="tags">${tags}</div>
+      </div>
+    </div>
+    <div class="moves">${moves}</div>
+    <div class="day-foot">
+      <div class="tip">💡 <b>Pro move:</b> ${day.tip}</div>
+      ${links?`<div class="blinks">${links}</div>`:""}
+    </div>
+  </article>`;
+}
+function actHTML(act){
+  return `<div class="act" id="${act.id}">
+    <div class="act-banner"><span class="num">${act.num}</span><h3>${act.title}</h3><span class="meta">${act.meta}</span></div>
+    ${act.days.map(dayHTML).join("")}
+  </div>`;
+}
+$("#acts").innerHTML = ACTS.map(actHTML).join("");
+
+/* ---------------- filter chips ---------------- */
+const active = new Set();  // empty = show all
+function applyFilter(){
+  document.querySelectorAll(".day").forEach(d=>{
+    const tags = d.dataset.tags.split(" ");
+    const show = active.size===0 || tags.some(t=>active.has(t));
+    d.classList.toggle("hide", !show);
+  });
+  document.querySelectorAll(".act").forEach(a=>{
+    const anyVisible = a.querySelector(".day:not(.hide)");
+    a.style.display = anyVisible ? "" : "none";
+  });
+}
+$("#filters").addEventListener("click", e=>{
+  const chip = e.target.closest(".chip"); if(!chip) return;
+  const tag = chip.dataset.tag;
+  if(tag==="all"){ active.clear(); }
+  else { active.has(tag) ? active.delete(tag) : active.add(tag); }
+  document.querySelectorAll(".chip").forEach(c=>{
+    if(c.dataset.tag==="all") c.classList.toggle("off", active.size!==0);
+    else c.classList.toggle("off", active.size!==0 && !active.has(c.dataset.tag));
+  });
+  applyFilter();
+});
+
+/* ---------------- book-ahead checklist (localStorage) ---------------- */
+const CHECKS = [
+  {id:"flights", t:"Flights to Malé (MLE)", s:"Usually via Dubai, Doha or Istanbul from the UK. Book early for late June.", urgent:true},
+  {id:"guesthouse", t:"Maafushi guesthouse — 6 nights", s:"Female-friendly guesthouse with Bikini Beach access. Read recent solo-traveller reviews.", urgent:true},
+  {id:"speedboat", t:"Friday speedboat transfer (arrival)", s:"Public ferry doesn't run Fridays — pre-book a speedboat & give your flight number.", urgent:true},
+  {id:"whaleshark", t:"Whale shark & manta safari", s:"The trip that sells out first. Book it early in your stay so weather can't kill it.", urgent:true},
+  {id:"imuga", t:"IMUGA traveller declaration", s:"Free online form, within 96 hrs of arrival AND departure. Do both.", urgent:true},
+  {id:"snorkel", t:"Coral, turtle & sandbank snorkel", s:"Your gentle first-swim day. Easy to book on the island too.", urgent:false},
+  {id:"scuba", t:"Discover Scuba try-dive", s:"PADI 5-star centre. Schedule it NOT in the 24 hrs before flying.", urgent:false},
+  {id:"watersports", t:"Parasail / jet-ski / flyboard", s:"Maafushi Dive power-sports. Morning slots = calmest lagoon.", urgent:false},
+  {id:"cooking", t:"Maldivian cooking class", s:"The culture highlight — small groups, book a day or two ahead.", urgent:false},
+  {id:"resort", t:"Resort day-pass (finale)", s:"Day-trip to a nearby private island for the luxe Maldives.", urgent:false},
+  {id:"dolphin", t:"Sunset dolphin cruise", s:"Perfect last evening — pair with the resort day if your flight's late.", urgent:false},
+  {id:"insurance", t:"Travel insurance (water-sports/diving)", s:"Make sure snorkelling, scuba & boat trips are covered.", urgent:true},
+];
+const SKEY = "maldives26.checks";
+let done = {};
+try{ done = JSON.parse(localStorage.getItem(SKEY)) || {}; }catch(e){ done = {}; }
+function renderChecks(){
+  $("#checklist").innerHTML = CHECKS.map(c=>`
+    <div class="check ${done[c.id]?'done':''}" data-id="${c.id}">
+      <div class="box">✓</div>
+      <div class="ct"><b>${c.t}</b><span>${c.s}</span>${c.urgent?'<div class="urgent">⚠ SORT EARLY</div>':''}</div>
+    </div>`).join("");
+  const n = CHECKS.filter(c=>done[c.id]).length;
+  $("#progBar").style.width = Math.round(n/CHECKS.length*100)+"%";
+  $("#progLabel").textContent = `${n} of ${CHECKS.length} sorted` + (n===CHECKS.length ? " — you're ready to fly 🌴" : "");
+}
+$("#checklist").addEventListener("click", e=>{
+  const el = e.target.closest(".check"); if(!el) return;
+  const id = el.dataset.id; done[id] = !done[id];
+  try{ localStorage.setItem(SKEY, JSON.stringify(done)); }catch(e){}
+  renderChecks();
+});
+renderChecks();
+
+/* ---------------- nav scroll-spy ---------------- */
+const links = [...document.querySelectorAll(".navlink")];
+const ids = ["act1","act2","act3","book","tips"];
+const io = new IntersectionObserver(entries=>{
+  entries.forEach(en=>{
+    if(en.isIntersecting){
+      links.forEach(l=>l.classList.toggle("on", l.getAttribute("href")==="#"+en.target.id));
+    }
+  });
+},{rootMargin:"-45% 0px -50% 0px"});
+ids.forEach(id=>{ const el=document.getElementById(id); if(el) io.observe(el); });
+})();
+</script>
+</body>
+</html>
